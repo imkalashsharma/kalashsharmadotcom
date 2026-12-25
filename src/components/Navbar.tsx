@@ -1,5 +1,4 @@
-import { Button, Image } from "antd";
-import { ArrowRight } from "react-feather";
+import { Image } from "antd";
 import { NavLink, useNavigate } from "react-router";
 
 type NavbarLinkType = {
@@ -38,7 +37,7 @@ export const Navbar = () => {
         </NavLink>
       </div>
 
-      <div className="navbar__links flex items-center gap-8">
+      <div className="navbar__links flex items-center gap-5 md:gap-8">
         {navbarLinks.map((link) => (
           <NavbarLink key={link.id} label={link.label} path={link.path} />
         ))}
@@ -56,7 +55,7 @@ const NavbarLink = ({ label, path }: { label: string; path: string }) => {
 
   return (
     <div
-      className="text-sm font-medium cursor-pointer"
+      className="text-xs md:text-sm cursor-pointer text-neutral-600 hover:text-neutral-900"
       onClick={() => navigate(path)}
     >
       {label}
@@ -66,7 +65,7 @@ const NavbarLink = ({ label, path }: { label: string; path: string }) => {
 
 const ContactButton = () => {
   return (
-    <div className="contactButton bg-purple-600 px-6 py-2 rounded-full text-sm font-medium cursor-pointer">
+    <div className="contactButton bg-purple-500 hover:bg-purple-700 transition-colors duration-200 ease-in-out text-white px-6 py-2 rounded-full text-xs md:text-sm cursor-pointer">
       CONTACT
     </div>
   );
