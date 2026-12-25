@@ -7,6 +7,7 @@ import { Home } from "@/pages/Home";
 import { Builds } from "@/pages/Builds";
 import { Writings } from "@/pages/Writings";
 import { Page404 } from "@/pages/Page404";
+import ScrollToTop from "./ScrollToTop";
 
 export const App = () => {
   return (
@@ -14,6 +15,7 @@ export const App = () => {
       <div className="app__layout flex flex-col items-center justify-center">
         <BrowserRouter>
           <Layout>
+            <ScrollToTop />
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/builds" element={<Builds />} />

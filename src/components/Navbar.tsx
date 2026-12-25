@@ -10,12 +10,12 @@ type NavbarLinkType = {
 const navbarLinks: NavbarLinkType[] = [
   {
     id: 0,
-    label: "BUILDS",
+    label: "Builds",
     path: "/builds",
   },
   {
     id: 1,
-    label: "WRITINGS",
+    label: "Writings",
     path: "/writings",
   },
 ];
@@ -66,7 +66,7 @@ const NavbarLink = ({ label, path }: { label: string; path: string }) => {
 const ContactButton = () => {
   return (
     <div className="contactButton bg-purple-500 hover:bg-purple-700 transition-colors duration-200 ease-in-out text-white px-6 py-2 rounded-full text-xs md:text-sm cursor-pointer">
-      CONTACT
+      Contact
     </div>
   );
 };

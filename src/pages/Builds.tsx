@@ -45,11 +45,17 @@ const ProductsView = () => {
         </span>
       </div>
 
-      <div className="productsView__view mb-10 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 md:p-2">
-        {products.map((product) => (
-          <ProjectCard key={product.id} data={product} />
-        ))}
-      </div>
+      {products.length === 0 ? (
+        <div className="productsView__noView font-light text-md md:text-lg">
+          Some bigger ideas are still taking shape. Check back soon.
+        </div>
+      ) : (
+        <div className="productsView__view mb-10 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 md:p-2">
+          {products.map((product) => (
+            <ProjectCard key={product.id} data={product} />
+          ))}
+        </div>
+      )}
     </div>
   );
 };
@@ -71,11 +77,17 @@ const EngBuildsView = () => {
         </span>
       </div>
 
-      <div className="engBuildsView__view mb-10 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 md:p-2">
-        {engBuilds.map((build) => (
-          <ProjectCard key={build.id} data={build} />
-        ))}
-      </div>
+      {engBuilds.length === 0 ? (
+        <div className="engBuilds__noView font-light text-md md:text-lg">
+          A few experiments are brewing. More builds coming soon.
+        </div>
+      ) : (
+        <div className="engBuildsView__view mb-10 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 md:p-2">
+          {engBuilds.map((build) => (
+            <ProjectCard key={build.id} data={build} />
+          ))}
+        </div>
+      )}
     </div>
   );
 };
