@@ -9,8 +9,8 @@ import { Page404 } from "@/pages/Page404";
 
 export const App = () => {
   return (
-    <div className="app">
-      <div className="app__layout">
+    <div className="app min-h-screen bg-red-600">
+      <div className="app__layout flex flex-col items-center justify-center">
         <BrowserRouter>
           <Layout>
             <Routes>
@@ -23,7 +23,7 @@ export const App = () => {
         </BrowserRouter>
       </div>
 
-      <div className="app_footer">Footer</div>
+      <div className="app_footer bg-green-500">Footer</div>
     </div>
   );
 };
