@@ -37,7 +37,7 @@ export const Footer = () => {
       </div>
 
       <div className="footer__copyright text-sm">
-        {`Copyright © Communitypro ${year}. All rights reserved.`}
+        {`Copyright © Kalash Sharma ${year}. All rights reserved.`}
       </div>
     </div>
   );
