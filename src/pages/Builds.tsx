@@ -16,14 +16,14 @@ export const Builds = () => {
           onClick={() => setSelected("products")}
           className={`builds__menu__products cursor-pointer text-sm md:text-md ${selected === "products" ? "bg-neutral-900 text-neutral-100 font-light px-5 py-2 rounded-full transition-all ease-in-out duration-300" : ""}`}
         >
-          Products
+          {`Products (${products.length})`}
         </button>
 
         <button
           onClick={() => setSelected("engBuilds")}
-          className={`builds__menu__engBuilds font-light cursor-pointer text-sm md:text-md ${selected === "engBuilds" ? "bg-neutral-900 text-neutral-100 font-light px-5 py-2 rounded-full transition-all ease-in-out duration-300" : ""}`}
+          className={`builds__menu__engBuilds cursor-pointer text-sm md:text-md ${selected === "engBuilds" ? "bg-neutral-900 text-neutral-100 font-light px-5 py-2 rounded-full transition-all ease-in-out duration-300" : ""}`}
         >
-          Engineering Builds
+          {`Engineering Builds (${engBuilds.length})`}
         </button>
       </div>
 
