@@ -65,7 +65,7 @@ const NavbarLink = ({ label, path }: { label: string; path: string }) => {
 
 const ContactButton = () => {
   return (
-    <div className="contactButton bg-purple-500 hover:bg-purple-700 transition-colors duration-200 ease-in-out text-white px-6 py-2 rounded-full text-xs md:text-sm cursor-pointer">
+    <div className="contactButton bg-emerald-600 hover:bg-emerald-800 transition-colors duration-200 ease-in-out text-white px-6 py-2 rounded-full text-xs md:text-sm cursor-pointer">
       Contact
     </div>
   );

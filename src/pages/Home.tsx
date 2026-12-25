@@ -43,7 +43,7 @@ const HeroSection = () => {
         Hi I'm Kalash
       </div>
 
-      <div className="heroSection__header font-bold text-3xl md:text-5xl text-center mb-2 text-neutral-900">
+      <div className="heroSection__header font-bold text-3xl md:text-5xl text-center mb-2 text-emerald-800">
         I turn ideas into products.
       </div>
 
