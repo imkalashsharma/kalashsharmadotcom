@@ -65,4 +65,59 @@ export const products: ProjectType[] = [
   },
 ];
 
-export const engBuilds: ProjectType[] = [];
+export const engBuilds: ProjectType[] = [
+  {
+    id: 0,
+    img: "/projects/projectImg.jpg",
+    github: "#",
+    live: "#",
+    label: "Project 1",
+    tech: "tech1, tech2",
+    description: "iojaoijrgoijgoiw",
+  },
+  {
+    id: 1,
+    img: "/projects/projectImg.jpg",
+    github: "#",
+    live: "#",
+    label: "Project 1",
+    tech: "tech1, tech2",
+    description: "iojaoijrgoijgoiw",
+  },
+  {
+    id: 2,
+    img: "/projects/projectImg.jpg",
+    github: "#",
+    live: "#",
+    label: "Project 1",
+    tech: "tech1, tech2",
+    description: "iojaoijrgoijgoiw",
+  },
+  {
+    id: 3,
+    img: "/projects/projectImg.jpg",
+    github: "#",
+    live: "#",
+    label: "Project 1",
+    tech: "tech1, tech2",
+    description: "iojaoijrgoijgoiw",
+  },
+  {
+    id: 4,
+    img: "/projects/projectImg.jpg",
+    github: "#",
+    live: "#",
+    label: "Project 1",
+    tech: "tech1, tech2",
+    description: "iojaoijrgoijgoiw",
+  },
+  {
+    id: 5,
+    img: "/projects/projectImg.jpg",
+    github: "#",
+    live: "#",
+    label: "Project 1",
+    tech: "tech1, tech2",
+    description: "iojaoijrgoijgoiw",
+  },
+];
