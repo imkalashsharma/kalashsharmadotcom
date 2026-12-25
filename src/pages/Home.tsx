@@ -83,7 +83,7 @@ const ProjectsSection = () => {
         </div>
       </div>
 
-      <div className="projectsSection mb-10 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 md:p-2">
+      <div className="projectsSection mb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-4 md:p-2">
         {products.slice(0, productsMaxCount).map((product) => (
           <ProjectCard key={product.id} data={product} />
         ))}

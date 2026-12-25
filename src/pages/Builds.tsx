@@ -50,7 +50,7 @@ const ProductsView = () => {
           Some bigger ideas are still taking shape. Check back soon.
         </div>
       ) : (
-        <div className="productsView__view mb-10 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 md:p-2">
+        <div className="productsView__view mb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-4 md:p-2">
           {products.map((product) => (
             <ProjectCard key={product.id} data={product} />
           ))}
@@ -82,7 +82,7 @@ const EngBuildsView = () => {
           A few experiments are brewing. More builds coming soon.
         </div>
       ) : (
-        <div className="engBuildsView__view mb-10 grid grid-cols-1 md:grid-cols-3 gap-4 p-4 md:p-2">
+        <div className="engBuildsView__view mb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-4 md:p-2">
           {engBuilds.map((build) => (
             <ProjectCard key={build.id} data={build} />
           ))}
