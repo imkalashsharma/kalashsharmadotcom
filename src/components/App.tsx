@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router";
 import { Layout } from "@/components/Layout";
+import { Footer } from "@/components/Footer";
 
 // import pages
 import { Home } from "@/pages/Home";
@@ -23,7 +24,9 @@ export const App = () => {
         </BrowserRouter>
       </div>
 
-      <div className="app_footer">Footer</div>
+      <div className="app_footer">
+        <Footer />
+      </div>
     </div>
   );
 };

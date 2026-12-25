@@ -67,7 +67,7 @@ const HeroSection = () => {
 const ProjectsSection = () => {
   const navigate = useNavigate();
 
-  const productsMaxCount: number = 6;
+  const productsMaxCount: number = 3;
 
   return (
     <div className="projectsSection">
