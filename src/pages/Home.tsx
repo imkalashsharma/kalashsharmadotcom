@@ -29,7 +29,17 @@ const HeroSection = () => {
 
   return (
     <div className="heroSection flex flex-col items-center">
-      <div className="heroSection__avatar mb-2">
+      <div className="heroSection__avatar__mobile md:hidden mb-2">
+        <Image
+          preview={false}
+          width={150}
+          height={150}
+          src={avatarImg}
+          alt="avatar"
+        />
+      </div>
+
+      <div className="heroSection__avatar hidden md:block mb-2">
         <Image
           preview={false}
           width={200}
