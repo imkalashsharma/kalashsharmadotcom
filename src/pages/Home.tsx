@@ -57,6 +57,7 @@ const HeroSection = () => {
           className="bg-neutral-900 hover:bg-black transition-colors ease-in-out duration-200 text-white px-6 md:px-8 py-3 rounded-full font-light text-xs md:text-sm"
           href={socials.linkedin}
           target="_blank"
+          rel="noopener noreferrer"
         >
           CONNECT WITH ME
         </a>
@@ -72,32 +73,36 @@ const ProjectsSection = () => {
 
   return (
     <div className="projectsSection">
-      <div className="projectsSection__header text-center mb-10">
-        <div className="projectsSection__header__heading text-3xl md:text-4xl font-bold mb-2">
-          Projects
-        </div>
+      {products.length === 0 ? null : (
+        <>
+          <div className="projectsSection__header text-center mb-10">
+            <div className="projectsSection__header__heading text-3xl md:text-4xl font-bold mb-2">
+              Projects
+            </div>
 
-        <div className="projectsSection__header__subheading text-md md:text-lg font-light">
-          Somethings I've built, some ideas I've explored, and a little
-          engineering behind each
-        </div>
-      </div>
+            <div className="projectsSection__header__subheading text-md md:text-lg font-light">
+              Somethings I've built, some ideas I've explored, and a little
+              engineering behind each
+            </div>
+          </div>
 
-      <div className="projectsSection mb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-4 md:p-2">
-        {products.slice(0, productsMaxCount).map((product) => (
-          <ProjectCard key={product.id} data={product} />
-        ))}
-      </div>
+          <div className="projectsSection mb-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-4 md:p-2">
+            {products.slice(0, productsMaxCount).map((product) => (
+              <ProjectCard key={product.id} data={product} />
+            ))}
+          </div>
 
-      <div className="projectsSection__seeMore flex items-center justify-center">
-        <button
-          className="bg-neutral-900 hover:bg-black hover:cursor-pointer transition-colors ease-in-out duration-200 text-white px-6 md:px-8 py-3 rounded-full font-light text-xs md:text-sm flex items-center gap-2"
-          onClick={() => navigate("/builds")}
-        >
-          <span>SEE MORE</span>
-          <ArrowRight size={16} />
-        </button>
-      </div>
+          <div className="projectsSection__seeMore flex items-center justify-center">
+            <button
+              className="bg-neutral-900 hover:bg-black hover:cursor-pointer transition-colors ease-in-out duration-200 text-white px-6 md:px-8 py-3 rounded-full font-light text-xs md:text-sm flex items-center gap-2"
+              onClick={() => navigate("/builds")}
+            >
+              <span>SEE MORE</span>
+              <ArrowRight size={16} />
+            </button>
+          </div>
+        </>
+      )}
     </div>
   );
 };

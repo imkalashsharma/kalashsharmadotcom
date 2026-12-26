@@ -1,4 +1,6 @@
+import { socials } from "@/data/socials";
 import { Image } from "antd";
+import { Mail } from "react-feather";
 import { NavLink, useNavigate } from "react-router";
 
 type NavbarLinkType = {
@@ -65,8 +67,15 @@ const NavbarLink = ({ label, path }: { label: string; path: string }) => {
 
 const ContactButton = () => {
   return (
-    <div className="contactButton bg-emerald-600 hover:bg-emerald-800 transition-colors duration-200 ease-in-out text-white px-6 py-2 rounded-full text-xs md:text-sm cursor-pointer">
-      Contact
-    </div>
+    <a
+      href={socials.mail}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="contactButton bg-emerald-600 hover:bg-emerald-800 transition-colors duration-200 ease-in-out text-white px-6 py-2 rounded-full text-xs md:text-sm cursor-pointer flex gap-2 items-center"
+    >
+      <Mail className="h-4 w-4" />
+
+      <span>Mail Me!</span>
+    </a>
   );
 };

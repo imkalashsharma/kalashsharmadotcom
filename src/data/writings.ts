@@ -7,83 +7,8 @@ export type WritingType = {
   tech: string[];
 };
 
-export const blogs: WritingType[] = [
-  {
-    id: 0,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-  {
-    id: 1,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-  {
-    id: 2,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-];
+export const blogs: WritingType[] = [];
 
-export const caseStudies: WritingType[] = [
-  {
-    id: 0,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-  {
-    id: 1,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-  {
-    id: 2,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-];
+export const caseStudies: WritingType[] = [];
 
-export const engDissections: WritingType[] = [
-  {
-    id: 0,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-  {
-    id: 1,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-  {
-    id: 2,
-    label: "Label 1",
-    description: "Description 1",
-    postedOn: "Jan 15, 2026",
-    link: "#",
-    tech: ["React", "TypeScript", "TailwindCSS"],
-  },
-];
+export const engDissections: WritingType[] = [];

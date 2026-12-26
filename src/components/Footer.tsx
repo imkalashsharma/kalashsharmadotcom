@@ -15,6 +15,7 @@ export const Footer = () => {
           href={socials.linkedin}
           target="_blank"
           className="footer__socials__linkedin"
+          rel="noopener noreferrer"
         >
           <Linkedin className="h-5 w-5" />
         </a>
@@ -23,6 +24,7 @@ export const Footer = () => {
           href={socials.github}
           target="_blank"
           className="footer__socials__github"
+          rel="noopener noreferrer"
         >
           <GitHub className="h-5 w-5" />
         </a>
@@ -31,6 +33,7 @@ export const Footer = () => {
           href={socials.mail}
           target="_blank"
           className="footer__socials__mail"
+          rel="noopener noreferrer"
         >
           <Mail className="h-5 w-5" />
         </a>
