@@ -4,6 +4,7 @@ export type WritingType = {
   description: string;
   postedOn: string;
   link: string;
+  tech: string[];
 };
 
 export const blogs: WritingType[] = [
@@ -13,6 +14,7 @@ export const blogs: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
   {
     id: 1,
@@ -20,6 +22,7 @@ export const blogs: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
   {
     id: 2,
@@ -27,6 +30,7 @@ export const blogs: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
 ];
 
@@ -37,6 +41,7 @@ export const caseStudies: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
   {
     id: 1,
@@ -44,6 +49,7 @@ export const caseStudies: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
   {
     id: 2,
@@ -51,6 +57,7 @@ export const caseStudies: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
 ];
 
@@ -61,6 +68,7 @@ export const engDissections: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
   {
     id: 1,
@@ -68,6 +76,7 @@ export const engDissections: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
   {
     id: 2,
@@ -75,5 +84,6 @@ export const engDissections: WritingType[] = [
     description: "Description 1",
     postedOn: "Jan 15, 2026",
     link: "#",
+    tech: ["React", "TypeScript", "TailwindCSS"],
   },
 ];

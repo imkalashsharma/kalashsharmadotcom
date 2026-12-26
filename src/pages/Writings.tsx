@@ -8,6 +8,7 @@ import {
   engDissections,
   type WritingType,
 } from "@/data/writings";
+import { Tag } from "antd";
 
 export const Writings = () => {
   const [selected, setSelected] = useState<string>("blogs");
@@ -131,22 +132,30 @@ const EngDissectionsView = () => {
 
 const Writing = ({ data }: { data: WritingType }) => {
   return (
-    <div className="writings mb-5">
-      <div className="writings__label text-xl flex items-center justify-between mb-1">
+    <div className="writings mb-8">
+      <div className="writings__label flex items-center justify-between mb-1">
         <a
           href={data.link}
           target="_blank"
-          className="writings__label__header font-semibold text-neutral-800 hover:text-neutral-900 cursor-pointer hover:underline"
+          className="writings__label__header text-lg md:text-xl font-semibold text-neutral-800 hover:text-neutral-900 cursor-pointer hover:underline mb-2"
         >
           {data.label}
         </a>
 
-        <div className="writings__label__postedOn text-sm text-neutral-700">
+        <div className="writings__label__postedOn text-xs md:text-sm text-neutral-700">
           {data.postedOn}
         </div>
       </div>
 
-      <div className="writings__description text-md text-neutral-700 font-light">
+      <div className="writings__tech flex gap-3 items-center mb-4">
+        {data.tech.map((tech) => (
+          <Tag key={tech} className="text-xs md:text-sm">
+            {tech}
+          </Tag>
+        ))}
+      </div>
+
+      <div className="writings__description text-sm md:text-md text-neutral-700 font-light">
         {data.description}
       </div>
     </div>
