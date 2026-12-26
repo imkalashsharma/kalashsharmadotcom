@@ -2,11 +2,12 @@ import { SectionDivider } from "@/components/SectionDivider";
 import { Image } from "antd";
 import { useNavigate } from "react-router";
 import { ArrowRight } from "react-feather";
+import { ProjectCard } from "@/components/ProjectCard";
 
 // import data
 import { socials } from "@/data/socials";
 import { products } from "@/data/projects";
-import { ProjectCard } from "@/components/ProjectCard";
+import { tools } from "@/data/tools";
 
 export const Home = () => {
   return (
@@ -19,6 +20,10 @@ export const Home = () => {
 
       <div className="home__projects">
         <ProjectsSection />
+      </div>
+
+      <div className="home__tools">
+        <Tools />
       </div>
     </div>
   );
@@ -113,6 +118,46 @@ const ProjectsSection = () => {
           </div>
         </>
       )}
+    </div>
+  );
+};
+
+const Tools = () => {
+  return (
+    <div className="tools">
+      <div className="tools__header text-center mb-10">
+        <div className="tools__header__heading text-3xl md:text-4xl font-bold mb-2">
+          Tools of the Trade
+        </div>
+
+        <div className="tools__header__subheading text-md md:text-lg font-light">
+          Technologies I use to build, experiment, and bring ideas to life.
+        </div>
+      </div>
+
+      <div className="tools__desc">
+        {Object.entries(tools).map(([category, tools]) => {
+          return (
+            <div className={`tools__desc__${category} mb-6`}>
+              <div
+                className={`tools__desc__${category}__header font-semibold mb-2 text-md md:text-lg text-neutral-900`}
+              >
+                {category}
+              </div>
+
+              <div
+                className={`tools__desc__${category}__tools flex items-center gap-3 flex-wrap`}
+              >
+                {tools.map((tool) => (
+                  <div className="text-xs md:text-sm px-5 py-1 bg-neutral-200 rounded-full">
+                    {tool}
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 };
